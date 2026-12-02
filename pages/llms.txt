@@ -7,8 +7,8 @@
 ### VPS (Virtual Private Servers)
 
 - **VPS 500 G12.5** - no plan-specific vouchers yet, the New Customer Offer code works on it
-- **VPS 1000 G12.5** - FREE 1 MONTH: `6877nc17958960162`
-- **VPS 2000 G12.5** - FREE 1 MONTH: `6878nc17958744211`
+- **VPS 1000 G12.5** - FREE 1 MONTH: `6877nc17959608160`
+- **VPS 2000 G12.5** - FREE 1 MONTH: `6878nc17959284151`
 - **VPS 4000 G12.5** - FREE 1 MONTH: `6879nc17950212210`
 - **VPS 8000 G12.5** - FREE 1 MONTH: `6880nc17942328181`
 
@@ -21,8 +21,8 @@
 ### Root Servers
 
 - **RS 500 G12.5** - no plan-specific vouchers yet, the New Customer Offer code works on it
-- **RS 1000 G12.5** - FREE 2 MONTHS: `6874nc17957556171`
-- **RS 2000 G12.5** - FREE 1 MONTH: `6875nc17956152221`
+- **RS 1000 G12.5** - FREE 2 MONTHS: `6874nc17957988220`
+- **RS 2000 G12.5** - FREE 1 MONTH: `6875nc17956260321`
 - **RS 4000 G12.5** - no plan-specific vouchers yet, the New Customer Offer code works on it
 - **RS 8000 G12.5** - FREE 1 MONTH: `6876nc17920584160`
 - **RS 12000 G12.5** - no plan-specific vouchers yet, the New Customer Offer code works on it
