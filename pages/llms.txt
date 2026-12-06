@@ -8,9 +8,9 @@
 
 - **VPS 500 G12.5** - no plan-specific vouchers yet, the New Customer Offer code works on it
 - **VPS 1000 G12.5** - FREE 1 MONTH: `6877nc17963928171`
-- **VPS 2000 G12.5** - FREE 1 MONTH: `6878nc17960688220`
+- **VPS 2000 G12.5** - FREE 1 MONTH: `6878nc17961660230`
 - **VPS 4000 G12.5** - FREE 1 MONTH: `6879nc17956476160`
-- **VPS 8000 G12.5** - FREE 1 MONTH: `6880nc17945244181`
+- **VPS 8000 G12.5** - FREE 1 MONTH: `6880nc17946000210`
 
 ### Web Hosting
 
