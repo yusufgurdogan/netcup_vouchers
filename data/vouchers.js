@@ -49,7 +49,6 @@ const voucherData = {
         name: "VPS 4000 G12.5",
         discount: "FREE 1 MONTH",
         codes: [
-          "6879nc17957664180",
           "6879nc17958096172",
           "6879nc17958744261",
           "6879nc17958744260",
@@ -62,7 +61,8 @@ const voucherData = {
           "6879nc17964252230",
           "6879nc17965116221",
           "6879nc17965116220",
-          "6879nc17966952220"],
+          "6879nc17966952220",
+          "6879nc17967708170"],
         fallbackCodesFrom: "New Customer Offer",
         specs: "12 vCores, 32 GB RAM, 512 GB SSD",
       },
