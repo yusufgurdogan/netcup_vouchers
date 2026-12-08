@@ -166,17 +166,20 @@ const voucherData = {
         codes: ["1929nc17341876259",
           "4604nc17901792231",
           "4604nc17901792230"],
+        fallbackCodesFrom: "New Customer Offer",
       },
       {
         name: "Webhosting 4000",
         discount: "30%",
         codes: ["1928nc17341876229"],
+        fallbackCodesFrom: "New Customer Offer",
       },
       {
         name: "Webhosting 2000",
         discount: "30%",
         codes: [
           "1927nc17387491610"],
+        fallbackCodesFrom: "New Customer Offer",
       }],
   },
   rootserver: {

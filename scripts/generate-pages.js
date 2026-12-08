@@ -112,7 +112,7 @@ const generateProductPage = (name, category, vouchers) => {
           ? `
                         <div class="alert alert-warning mb-3">
                             <i class="fas fa-clock me-2"></i>
-                            netcup hasn't released ${name} vouchers yet. Until it does, this €5 new-customer code works on it (any order except domains).
+                            There are no ${name} vouchers right now. Until there are, this €5 new-customer code works on it (any order except domains).
                         </div>`
           : ""
       }${vouchers.codes
@@ -873,7 +873,7 @@ const generateLlmsTxt = () => {
 
     data.items.forEach((item) => {
       if (item.usingFallback) {
-        content += `- **${item.name}** - no plan-specific vouchers yet, the New Customer Offer code works on it\n`;
+        content += `- **${item.name}** - no plan-specific vouchers right now, the New Customer Offer code works on it\n`;
       } else if (item.codes && item.codes.length > 0) {
         const firstCode = item.codes[0];
         content += `- **${item.name}** - ${item.discount}: \`${firstCode}\`\n`;
