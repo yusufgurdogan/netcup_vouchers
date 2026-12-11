@@ -215,7 +215,6 @@ const voucherData = {
         name: "RS 2000 G12.5",
         discount: "FREE 1 MONTH",
         codes: [
-          "6875nc17962416320",
           "6875nc17963172220",
           "6875nc17964252280",
           "6875nc17965980281",
@@ -224,7 +223,8 @@ const voucherData = {
           "6875nc17967276230",
           "6875nc17967384232",
           "6875nc17967384231",
-          "6875nc17967384230"],
+          "6875nc17967384230",
+          "6875nc17970192240"],
         fallbackCodesFrom: "New Customer Offer",
         specs: "8 dedicated cores, 16 GB RAM, 256 GB NVMe",
       },
