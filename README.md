@@ -71,7 +71,6 @@
 ### Root Server
 
 - **RS 1000 G12.5** (FREE 2 MONTHS)
-  - `6874nc17966628220`
   - `6874nc17966952260`
   - `6874nc17967168212`
   - `6874nc17967168211`
@@ -81,6 +80,7 @@
   - `6874nc17969436191`
   - `6874nc17969436190`
   - `6874nc17971164190`
+  - `6874nc17971272170`
 
 - **RS 2000 G12.5** (FREE 1 MONTH)
   - `6875nc17964252280`
@@ -127,4 +127,4 @@
 3. Click to copy the code
 4. Redeem at [netcup.com](https://www.netcup.com/en/checkout/cart)
 
-Last updated: 12/12/2026
+Last updated: 12/13/2026
