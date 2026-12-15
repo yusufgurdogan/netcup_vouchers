@@ -70,7 +70,6 @@ const voucherData = {
         name: "VPS 8000 G12.5",
         discount: "FREE 1 MONTH",
         codes: [
-          "6880nc17951184210",
           "6880nc17952696260",
           "6880nc17953884260",
           "6880nc17954316220",
@@ -90,7 +89,8 @@ const voucherData = {
           "6880nc17965980231",
           "6880nc17965980230",
           "6880nc17969112180",
-          "6880nc17970840270"],
+          "6880nc17970840270",
+          "6880nc17973756170"],
         fallbackCodesFrom: "New Customer Offer",
         specs: "16 vCores, 64 GB RAM, 1 TB SSD",
       },
