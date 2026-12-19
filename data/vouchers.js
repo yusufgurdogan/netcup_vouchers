@@ -199,7 +199,6 @@ const voucherData = {
         discount: "FREE 2 MONTHS",
         codes: [
           "6874nc17969436191",
-          "6874nc17971164190",
           "6874nc17971272170",
           "6874nc17972028230",
           "6874nc17972352220",
@@ -207,7 +206,8 @@ const voucherData = {
           "6874nc17975052190",
           "6874nc17975700171",
           "6874nc17975700170",
-          "6874nc17975916190"],
+          "6874nc17975916190",
+          "6874nc17976996170"],
         fallbackCodesFrom: "New Customer Offer",
         specs: "4 dedicated cores, 8 GB RAM, 128 GB NVMe",
       },
