@@ -44,7 +44,6 @@
   - `6879nc17971380250`
 
 - **VPS 8000 G12.5** (FREE 1 MONTH)
-  - `6880nc17954316220`
   - `6880nc17955180181`
   - `6880nc17955180180`
   - `6880nc17958204160`
@@ -54,6 +53,7 @@
   - `6880nc17963496160`
   - `6880nc17963928270`
   - `6880nc17964684231`
+  - `6880nc17964684230`
 
 ### Webhosting
 
@@ -126,4 +126,4 @@
 3. Click to copy the code
 4. Redeem at [netcup.com](https://www.netcup.com/en/checkout/cart)
 
-Last updated: 12/19/2026
+Last updated: 12/20/2026
