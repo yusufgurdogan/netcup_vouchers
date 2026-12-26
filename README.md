@@ -8,8 +8,6 @@
 ### VPS
 
 - **VPS 1000 G12.5** (FREE 1 MONTH)
-  - `6877nc17977860170`
-  - `6877nc17978832200`
   - `6877nc17978940170`
   - `6877nc17979804180`
   - `6877nc17980668180`
@@ -18,6 +16,8 @@
   - `6877nc17981964171`
   - `6877nc17981964170`
   - `6877nc17982072160`
+  - `6877nc17982828181`
+  - `6877nc17982828180`
 
 - **VPS 2000 G12.5** (FREE 1 MONTH)
   - `6878nc17972892180`
@@ -126,4 +126,4 @@
 3. Click to copy the code
 4. Redeem at [netcup.com](https://www.netcup.com/en/checkout/cart)
 
-Last updated: 12/25/2026
+Last updated: 12/26/2026
