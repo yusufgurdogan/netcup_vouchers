@@ -75,11 +75,11 @@
   - `6874nc17977212232`
   - `6874nc17977212231`
   - `6874nc17977212230`
-  - `6874nc17978292170`
   - `6874nc17981208270`
   - `6874nc17981316270`
   - `6874nc17981856230`
   - `6874nc17982288220`
+  - `6874nc17983692170`
 
 - **RS 2000 G12.5** (FREE 1 MONTH)
   - `6875nc17970192240`
@@ -126,4 +126,4 @@
 3. Click to copy the code
 4. Redeem at [netcup.com](https://www.netcup.com/en/checkout/cart)
 
-Last updated: 12/26/2026
+Last updated: 12/27/2026
