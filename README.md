@@ -13,11 +13,11 @@
   - `6877nc17980668180`
   - `6877nc17981856180`
   - `6877nc17981964172`
-  - `6877nc17981964171`
   - `6877nc17981964170`
   - `6877nc17982072160`
   - `6877nc17982828181`
   - `6877nc17982828180`
+  - `6877nc17984232180`
 
 - **VPS 2000 G12.5** (FREE 1 MONTH)
   - `6878nc17979048171`
@@ -126,4 +126,4 @@
 3. Click to copy the code
 4. Redeem at [netcup.com](https://www.netcup.com/en/checkout/cart)
 
-Last updated: 12/27/2026
+Last updated: 12/28/2026
