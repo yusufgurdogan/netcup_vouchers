@@ -82,7 +82,7 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         with:
           artifact_name: github-pages
           token: ${{ github.token }}
@@ -95,7 +95,7 @@ jobs:
         id: deployment2
         if: steps.deployment.outcome == 'failure'
         continue-on-error: true
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         with:
           artifact_name: github-pages
           token: ${{ github.token }}
@@ -107,7 +107,7 @@ jobs:
       - name: Deploy to GitHub Pages (third attempt)
         id: deployment3
         if: steps.deployment2.outcome == 'failure'
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
         with:
           artifact_name: github-pages
           token: ${{ github.token }}
